@@ -28,7 +28,7 @@ f=mayadyn_linux_amd64.tar.gz        # pick yours from the table
 curl -fsSLO https://github.com/mayadyn/cli/releases/latest/download/$f
 curl -fsSLO https://github.com/mayadyn/cli/releases/latest/download/SHA256SUMS
 grep " $f\$" SHA256SUMS | sha256sum -c -     # macOS: | shasum -a 256 -c -
-tar -xzf $f mayadyn && sudo install mayadyn /usr/local/bin/
+tar -xzf $f && sudo install mayadyn /usr/local/bin/
 mayadyn version
 ```
 
